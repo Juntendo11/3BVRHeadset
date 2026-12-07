@@ -15,7 +15,7 @@ Lighthouse tracking could be added for 6 DOF tracking.
 <img width="4032" height="3024" alt="image3" src="https://github.com/user-attachments/assets/7fdf341d-4651-40de-b170-ed5501cebb9a" />
 
 # BOM
-| BOM | Quantity | Unit Price (AUD) | Total Price (AUD) | URL |
+| BOM | Quantity | Unit Price (USD) | Total Price (USD) | URL |
 |---|---:|---:|---:|---|
 | Dual Screen | 1 | $104.65 | $104.65 | [AliExpress](https://a.aliexpress.com/_mNIodZZ) |
 | Fresnel Lens | 2 | $2.78 | $5.56 | [AliExpress](https://www.aliexpress.com/item/1005008058645106.html?spm=a2g0o.order_list.order_list_main.260.29281802EbFzjs) |
