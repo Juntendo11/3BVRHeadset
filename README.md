@@ -17,7 +17,7 @@ Lighthouse tracking could be added for 6 DOF tracking.
 # BOM
 | BOM | Quantity | Unit Price (AUD) | Total Price (AUD) | URL |
 |---|---:|---:|---:|---|
-| Dual Screen | 1 | $104.65 | $104.65 | [AliExpress](https://www.aliexpress.com/item/1005010634057984.html?spm=a2g0o.order_list.order_list_main.165.29281802EbFzjs) |
+| Dual Screen | 1 | $104.65 | $104.65 | [AliExpress](https://a.aliexpress.com/_mNIodZZ) |
 | Fresnel Lens | 2 | $2.78 | $5.56 | [AliExpress](https://www.aliexpress.com/item/1005008058645106.html?spm=a2g0o.order_list.order_list_main.260.29281802EbFzjs) |
 | ESP32S3EYE | 2 | $15.13 | $30.26 | [AliExpress](https://www.aliexpress.com/item/1005004788285643.html?spm=a2g0o.order_list.order_list_main.225.29281802EbFzjs) |
 | Pro Micro 324U | 1 | $4.72 | $4.72 | [AliExpress](https://www.aliexpress.com/item/1005010634057984.html?spm=a2g0o.order_list.order_list_main.165.29281802EbFzjs) |
